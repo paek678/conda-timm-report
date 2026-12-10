@@ -1,0 +1,94 @@
+>python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrained --device cpu --topk 5 --workers 0 --batch-size 1
+Running inference in float32. AMP not enabled.
+Loading pretrained weights from Hugging Face hub (timm/mobilenetv3_large_100.ra_in1k)
+HTTP Request: HEAD https://huggingface.co/timm/mobilenetv3_large_100.ra_in1k/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[timm/mobilenetv3_large_100.ra_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+Model mobilenetv3_large_100 created, param count: 5483032
+Predict: [0/5] Time 0.330 (0.330)
+--result
+{
+    "banana_01.jpg":{
+        "label":[
+            "banana",
+            "hook, claw",
+            "orange",
+            "toilet seat",
+            "puck, hockey puck"
+        ],
+        "prob":[
+            0.9591305852,
+            0.0023212829,
+            0.0019509979,
+            0.0015412242,
+            0.000659301
+        ]
+    },
+    "banana_02.jpg":{
+        "label":[
+            "banana",
+            "lemon",
+            "orange",
+            "spaghetti squash",
+            "acorn squash"
+        ],
+        "prob":[
+            0.9296156168,
+            0.0056797303,
+            0.0055792201,
+            0.0037794372,
+            0.0029109726
+        ]
+    },
+    "banana_03.jpg":{
+        "label":[
+            "banana",
+            "zucchini, courgette",
+            "cucumber, cuke",
+            "slug",
+            "spaghetti squash"
+        ],
+        "prob":[
+            0.9613707662,
+            0.0019146306,
+            0.0012825031,
+            0.0012028742,
+            0.0010724057
+        ]
+    },
+    "banana_04.jpg":{
+        "label":[
+            "banana",
+            "orange",
+            "pineapple, ananas",
+            "motor scooter, scooter",
+            "broccoli"
+        ],
+        "prob":[
+            0.9559187889,
+            0.0010025544,
+            0.0009847238,
+            0.0003891977,
+            0.0003365659
+        ]
+    },
+    "banana_05.jpg":{
+        "label":[
+            "banana",
+            "broccoli",
+            "artichoke, globe artichoke",
+            "grocery store, grocery, food market, market",
+            "pot, flowerpot"
+        ],
+        "prob":[
+            0.4707152545,
+            0.1474229395,
+            0.1093647033,
+            0.0537176766,
+            0.0055578868
+        ]
+    }
+}
+
+(my-timm-study) C:\Users\paek6\OneDrive\Desktop\opstduy\opensourcestudy\pytorch-image-models>
