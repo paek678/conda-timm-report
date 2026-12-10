@@ -74,9 +74,17 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 **`banana_05.jpg`**는 초록색 바나나가 많이 모여 있는 사진이다. 1순위는 banana(47.0715%)였고, 이어서 broccoli(14.7423%), artichoke, globe artichoke(10.9365%), grocery store, grocery, food market, market(5.3718%), pot, flowerpot(0.5558%)가 나왔다.
 
-아래 화면은 중복 이미지를 정리하기 전 추론 결과의 일부이다. 이후 중복 파일을 제거하고 다시 실행했으며, 최종 결과는 위에 서술한 내용과 실행 로그 원문처럼 5건이었다. 최종 실행 화면 전체가 한 장의 캡처에 담기지 않아, 각 이미지의 상위 5개 결과를 위에 모두 적고 실행 로그 원문도 함께 첨부하였다.
+최종 실행 결과가 한 화면에 모두 들어가지 않아, 아래의 연속 캡처 5장에 나누어 기록하였다. 첫 화면에는 `Predict: [0/5]`가 표시되고 마지막 화면에는 출력이 끝난 뒤의 명령 프롬프트가 표시된다. 화면 사이에 일부 출력이 겹치므로 사진별 항목과 확률을 빠짐없이 확인할 수 있다.
 
-![중복 정리 전 이미지 분류 결과 일부](screenshots/06-initial-results.png)
+![최종 분류 결과 화면 1: 5장 처리 및 첫 번째 이미지](screenshots/07-final-result-1.png)
+
+![최종 분류 결과 화면 2: 두 번째와 세 번째 이미지](screenshots/08-final-result-2.png)
+
+![최종 분류 결과 화면 3: 세 번째와 네 번째 이미지](screenshots/09-final-result-3.png)
+
+![최종 분류 결과 화면 4: 네 번째와 다섯 번째 이미지](screenshots/10-final-result-4.png)
+
+![최종 분류 결과 화면 5: 다섯 번째 이미지와 실행 종료](screenshots/11-final-result-5.png)
 
 ## 4. 결과 고찰
 
