@@ -17,7 +17,6 @@ Anaconda Prompt에서 Python 3.12를 사용하는 my-timm-study 환경을 만들
 ```bat
 conda create -n my-timm-study python=3.12
 conda activate my-timm-study
-python --version
 ```
 
 아래 화면에서 가상환경 생성이 완료되고 프롬프트 앞에 (my-timm-study)가 표시된 것을 확인했다.
