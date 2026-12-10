@@ -46,13 +46,11 @@ pip install -r requirements.txt
 
 바나나 사진 5장을 프로젝트 최상단의 `images` 폴더에 넣었다. 사진은 서로 다른 Wikimedia Commons 자료를 사용하였고, 각 사진의 출처는 아래에 기록하였다.
 
-| 파일 | 사진 출처 |
-|---|---|
-| `banana_01.jpg` | [Banana (1).jpg](https://commons.wikimedia.org/wiki/File:Banana_(1).jpg) |
-| `banana_02.jpg` | [Banana.arp.750pix.jpg](https://commons.wikimedia.org/wiki/File:Banana.arp.750pix.jpg) |
-| `banana_03.jpg` | [Banana on white background.jpg](https://commons.wikimedia.org/wiki/File:Banana_on_white_background.jpg) |
-| `banana_04.jpg` | [Bunch of bananas.JPG](https://commons.wikimedia.org/wiki/File:Bunch_of_bananas.JPG) |
-| `banana_05.jpg` | [Banana pic.jpg](https://commons.wikimedia.org/wiki/File:Banana_pic.jpg) |
+- `banana_01.jpg`의 출처는 [Banana (1).jpg](https://commons.wikimedia.org/wiki/File:Banana_(1).jpg)이다.
+- `banana_02.jpg`의 출처는 [Banana.arp.750pix.jpg](https://commons.wikimedia.org/wiki/File:Banana.arp.750pix.jpg)이다.
+- `banana_03.jpg`의 출처는 [Banana on white background.jpg](https://commons.wikimedia.org/wiki/File:Banana_on_white_background.jpg)이다.
+- `banana_04.jpg`의 출처는 [Bunch of bananas.JPG](https://commons.wikimedia.org/wiki/File:Bunch_of_bananas.JPG)이다.
+- `banana_05.jpg`의 출처는 [Banana pic.jpg](https://commons.wikimedia.org/wiki/File:Banana_pic.jpg)이다.
 
 과제에서 지정한 `mobilenetv3_large_100` 모델을 사전 학습된 가중치와 함께 CPU에서 실행하였다. `--topk 5`는 사진마다 확률이 높은 분류 항목 5개를 출력하며, `--workers 0`과 `--batch-size 1`은 실습 자료의 설정을 따른 것이다.
 
@@ -62,17 +60,19 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 ### 3.4. 분류 결과
 
-최종 실행 로그의 `Predict: [0/5]`에서 사진 5장이 처리된 것을 확인하였다. 다섯 사진 모두 1순위 분류 결과가 `banana`였다. 아래 확률은 출력된 값을 백분율로 바꿔 소수점 둘째 자리까지 표시한 것이다.
+최종 실행 로그의 `Predict: [0/5]`에서 사진 5장이 처리된 것을 확인하였다. 다섯 사진 모두 1순위 분류 결과가 `banana`였다. 아래에는 각 사진의 상위 5개 분류 항목과 출력된 확률을 순서대로 모두 적었다. 확률은 실행 로그의 소수 값을 백분율로 바꿔 소수점 넷째 자리까지 표시하였다.
 
 [최종 실행 로그 원문](results/final-run.txt)에는 이미지 5장의 상위 5개 분류 항목과 확률이 모두 기록되어 있다.
 
-| 입력 사진 | 1순위 분류 항목 | 1순위 확률 | 2순위 분류 항목 |
-|---|---|---:|---|
-| `banana_01.jpg` | banana | 95.91% | hook, claw |
-| `banana_02.jpg` | banana | 92.96% | lemon |
-| `banana_03.jpg` | banana | 96.14% | zucchini, courgette |
-| `banana_04.jpg` | banana | 95.59% | orange |
-| `banana_05.jpg` | banana | 47.07% | broccoli |
+**`banana_01.jpg`**는 바나나 한 개가 흰 배경에 놓인 사진이다. 1순위는 banana(95.9131%)였고, 이어서 hook, claw(0.2321%), orange(0.1951%), toilet seat(0.1541%), puck, hockey puck(0.0659%)가 나왔다.
+
+**`banana_02.jpg`**는 탁자 위의 노란 바나나 묶음 사진이다. 1순위는 banana(92.9616%)였고, 이어서 lemon(0.5680%), orange(0.5579%), spaghetti squash(0.3779%), acorn squash(0.2911%)가 나왔다.
+
+**`banana_03.jpg`**는 바나나 한 개가 흰 배경에 놓인 사진이다. 1순위는 banana(96.1371%)였고, 이어서 zucchini, courgette(0.1915%), cucumber, cuke(0.1283%), slug(0.1203%), spaghetti squash(0.1072%)가 나왔다.
+
+**`banana_04.jpg`**는 노란 바나나 묶음 사진이다. 1순위는 banana(95.5919%)였고, 이어서 orange(0.1003%), pineapple, ananas(0.0985%), motor scooter, scooter(0.0389%), broccoli(0.0337%)가 나왔다.
+
+**`banana_05.jpg`**는 초록색 바나나가 많이 모여 있는 사진이다. 1순위는 banana(47.0715%)였고, 이어서 broccoli(14.7423%), artichoke, globe artichoke(10.9365%), grocery store, grocery, food market, market(5.3718%), pot, flowerpot(0.5558%)가 나왔다.
 
 아래 화면은 중복 이미지를 정리하기 전 추론 결과의 일부이다. 이후 중복 파일을 제거하고 다시 실행했으며, 최종 결과는 위 표와 실행 로그 원문처럼 5건이었다.
 
