@@ -74,7 +74,7 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 **`banana_05.jpg`**는 초록색 바나나가 많이 모여 있는 사진이다. 1순위는 banana(47.0715%)였고, 이어서 broccoli(14.7423%), artichoke, globe artichoke(10.9365%), grocery store, grocery, food market, market(5.3718%), pot, flowerpot(0.5558%)가 나왔다.
 
-아래 화면은 중복 이미지를 정리하기 전 추론 결과의 일부이다. 이후 중복 파일을 제거하고 다시 실행했으며, 최종 결과는 위 표와 실행 로그 원문처럼 5건이었다.
+아래 화면은 중복 이미지를 정리하기 전 추론 결과의 일부이다. 이후 중복 파일을 제거하고 다시 실행했으며, 최종 결과는 위에 서술한 내용과 실행 로그 원문처럼 5건이었다. 최종 실행 화면 전체가 한 장의 캡처에 담기지 않아, 각 이미지의 상위 5개 결과를 위에 모두 적고 실행 로그 원문도 함께 첨부하였다.
 
 ![중복 정리 전 이미지 분류 결과 일부](screenshots/06-initial-results.png)
 
@@ -87,5 +87,7 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 ![이미지가 없는 폴더에서 발생한 오류](screenshots/05-no-images.png)
 
 한때 동일한 사진이 `images`와 그 하위 폴더에 중복으로 들어 있어 결과가 10건 출력되었다. 중복을 제거하고 다시 실행하여 최종적으로 5건의 결과를 얻었다. 네 장의 노란 바나나 사진은 1순위 확률이 약 93~96%였지만, 초록색 바나나가 여러 송이 모여 있는 `banana_05.jpg`는 47.07%였다. 색과 구도가 다른 사진에서는 모델의 확신이 낮아질 수 있음을 결과에서 확인하였다. 다만 다섯 장 모두 바나나가 1순위였으므로 이번 입력에서는 분류 대상 자체는 맞혔다.
+
+`conda create`는 독립적인 Python 환경을 만들고, `conda activate`는 그 환경을 현재 터미널에서 사용하도록 전환한다. `git clone`은 GitHub 저장소의 파일을 로컬 컴퓨터로 복제한다. `pip install -r requirements.txt`는 프로젝트 관리자가 지정한 패키지들을 설치하지만, 이번 실행에서 필요했던 `pandas`는 별도로 설치해야 했다. `python inference.py`는 준비한 이미지에 모델을 적용해 분류 결과를 출력한다.
 
 이번 실습을 통해 프로젝트별 가상환경을 사용하는 이유, `requirements.txt`를 이용한 설치 방법, 누락된 패키지와 실행 환경의 오류를 해결하는 과정을 확인하였다.
