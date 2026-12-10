@@ -74,13 +74,11 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 **`banana_05.jpg`**는 초록색 바나나가 많이 모여 있는 사진이다. 1순위는 banana(47.0715%)였고, 이어서 broccoli(14.7423%), artichoke, globe artichoke(10.9365%), grocery store, grocery, food market, market(5.3718%), pot, flowerpot(0.5558%)가 나왔다.
 
-최종 실행 결과가 한 화면에 모두 들어가지 않아, 아래의 연속 캡처 5장에 나누어 기록하였다. 첫 화면에는 `Predict: [0/5]`가 표시되고 마지막 화면에는 출력이 끝난 뒤의 명령 프롬프트가 표시된다. 화면 사이에 일부 출력이 겹치므로 사진별 항목과 확률을 빠짐없이 확인할 수 있다. 작게 표시된 캡처를 클릭하면 원본 크기로 볼 수 있다.
+최종 실행 결과 중 다섯 이미지의 분류값을 아래의 연속 캡처 3장에 나누어 기록하였다. 첫 번째 캡처에는 1·2번 이미지, 두 번째에는 3·4번 이미지, 세 번째에는 5번 이미지의 분류 결과가 표시된다. 작게 표시된 캡처를 클릭하면 원본 크기로 볼 수 있으며, 실행 과정 전체는 [최종 실행 기록](results/final-run.txt)에서 확인할 수 있다.
 
 <p align="center"><a href="screenshots/07-final-result-1.png"><img src="screenshots/07-final-result-1.png" alt="최종 분류 결과 화면 1" width="330"></a> <a href="screenshots/08-final-result-2.png"><img src="screenshots/08-final-result-2.png" alt="최종 분류 결과 화면 2" width="330"></a></p>
 
-<p align="center"><a href="screenshots/09-final-result-3.png"><img src="screenshots/09-final-result-3.png" alt="최종 분류 결과 화면 3" width="330"></a> <a href="screenshots/10-final-result-4.png"><img src="screenshots/10-final-result-4.png" alt="최종 분류 결과 화면 4" width="330"></a></p>
-
-<p align="center"><a href="screenshots/11-final-result-5.png"><img src="screenshots/11-final-result-5.png" alt="최종 분류 결과 화면 5" width="330"></a></p>
+<p align="center"><a href="screenshots/09-final-result-3.png"><img src="screenshots/09-final-result-3.png" alt="최종 분류 결과 화면 3" width="330"></a></p>
 
 ## 4. 결과 고찰
 
