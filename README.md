@@ -22,7 +22,7 @@ python --version
 
 아래 화면에서 가상환경 생성이 완료되고 프롬프트 앞에 `(my-timm-study)`가 표시된 것을 확인할 수 있다.
 
-![Conda 가상환경 생성 및 활성화 화면](screenshots/01-conda-environment.png)
+<p align="center"><a href="screenshots/01-conda-environment.png"><img src="screenshots/01-conda-environment.png" alt="Conda 가상환경 생성 및 활성화 화면" width="550"></a></p>
 
 ### 3.2. 오픈소스 프로젝트 복제 및 패키지 설치
 
@@ -36,11 +36,11 @@ pip install -r requirements.txt
 
 다음 화면에는 `git clone` 명령과 복제 완료 메시지가 나타난다.
 
-![프로젝트 복제 완료 화면](screenshots/02-project-clone.png)
+<p align="center"><a href="screenshots/02-project-clone.png"><img src="screenshots/02-project-clone.png" alt="프로젝트 복제 완료 화면" width="550"></a></p>
 
 처음 추론 스크립트를 실행했을 때 `No module named 'pandas'` 오류가 발생하였다. `pip install pandas` 명령으로 빠진 패키지를 추가 설치하였으며, 설치 완료 메시지를 확인하였다.
 
-![pandas 설치 화면](screenshots/03-pandas-install.png)
+<p align="center"><a href="screenshots/03-pandas-install.png"><img src="screenshots/03-pandas-install.png" alt="pandas 설치 화면" width="550"></a></p>
 
 ### 3.3. 이미지 준비 및 모델 실행
 
@@ -74,25 +74,19 @@ python inference.py --data-dir ./images --model mobilenetv3_large_100 --pretrain
 
 **`banana_05.jpg`**는 초록색 바나나가 많이 모여 있는 사진이다. 1순위는 banana(47.0715%)였고, 이어서 broccoli(14.7423%), artichoke, globe artichoke(10.9365%), grocery store, grocery, food market, market(5.3718%), pot, flowerpot(0.5558%)가 나왔다.
 
-최종 실행 결과가 한 화면에 모두 들어가지 않아, 아래의 연속 캡처 5장에 나누어 기록하였다. 첫 화면에는 `Predict: [0/5]`가 표시되고 마지막 화면에는 출력이 끝난 뒤의 명령 프롬프트가 표시된다. 화면 사이에 일부 출력이 겹치므로 사진별 항목과 확률을 빠짐없이 확인할 수 있다.
+최종 실행 결과가 한 화면에 모두 들어가지 않아, 아래의 연속 캡처 5장에 나누어 기록하였다. 첫 화면에는 `Predict: [0/5]`가 표시되고 마지막 화면에는 출력이 끝난 뒤의 명령 프롬프트가 표시된다. 화면 사이에 일부 출력이 겹치므로 사진별 항목과 확률을 빠짐없이 확인할 수 있다. 작게 표시된 캡처를 클릭하면 원본 크기로 볼 수 있다.
 
-![최종 분류 결과 화면 1: 5장 처리 및 첫 번째 이미지](screenshots/07-final-result-1.png)
+<p align="center"><a href="screenshots/07-final-result-1.png"><img src="screenshots/07-final-result-1.png" alt="최종 분류 결과 화면 1" width="330"></a> <a href="screenshots/08-final-result-2.png"><img src="screenshots/08-final-result-2.png" alt="최종 분류 결과 화면 2" width="330"></a></p>
 
-![최종 분류 결과 화면 2: 두 번째와 세 번째 이미지](screenshots/08-final-result-2.png)
+<p align="center"><a href="screenshots/09-final-result-3.png"><img src="screenshots/09-final-result-3.png" alt="최종 분류 결과 화면 3" width="330"></a> <a href="screenshots/10-final-result-4.png"><img src="screenshots/10-final-result-4.png" alt="최종 분류 결과 화면 4" width="330"></a></p>
 
-![최종 분류 결과 화면 3: 세 번째와 네 번째 이미지](screenshots/09-final-result-3.png)
-
-![최종 분류 결과 화면 4: 네 번째와 다섯 번째 이미지](screenshots/10-final-result-4.png)
-
-![최종 분류 결과 화면 5: 다섯 번째 이미지와 실행 종료](screenshots/11-final-result-5.png)
+<p align="center"><a href="screenshots/11-final-result-5.png"><img src="screenshots/11-final-result-5.png" alt="최종 분류 결과 화면 5" width="330"></a></p>
 
 ## 4. 결과 고찰
 
 실습 중 세 가지 실행 문제를 해결하였다. 첫째, 초기 실행에서는 `pandas`가 설치되지 않아 스크립트의 import 단계에서 멈췄다. 필요한 패키지를 설치한 뒤 다음 단계까지 실행할 수 있었다. 둘째, Windows의 Smart App Control 정책이 `pandas`의 실행 파일을 차단하여 다시 오류가 발생하였다. 이 컴퓨터의 보안 설정을 조정한 뒤 모델을 불러올 수 있었다. 셋째, `images` 폴더가 비어 있었을 때는 `Found 0 images` 오류가 발생하였다. 사진 5장을 폴더에 넣은 후 추론을 진행하였다.
 
-![Windows 애플리케이션 제어 차단 오류](screenshots/04-windows-block.png)
-
-![이미지가 없는 폴더에서 발생한 오류](screenshots/05-no-images.png)
+<p align="center"><a href="screenshots/04-windows-block.png"><img src="screenshots/04-windows-block.png" alt="Windows 애플리케이션 제어 차단 오류" width="330"></a> <a href="screenshots/05-no-images.png"><img src="screenshots/05-no-images.png" alt="이미지가 없는 폴더에서 발생한 오류" width="330"></a></p>
 
 한때 동일한 사진이 `images`와 그 하위 폴더에 중복으로 들어 있어 결과가 10건 출력되었다. 중복을 제거하고 다시 실행하여 최종적으로 5건의 결과를 얻었다. 네 장의 노란 바나나 사진은 1순위 확률이 약 93~96%였지만, 초록색 바나나가 여러 송이 모여 있는 `banana_05.jpg`는 47.07%였다. 색과 구도가 다른 사진에서는 모델의 확신이 낮아질 수 있음을 결과에서 확인하였다. 다만 다섯 장 모두 바나나가 1순위였으므로 이번 입력에서는 분류 대상 자체는 맞혔다.
 
